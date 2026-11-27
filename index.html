@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade – [NOME DO APLICATIVO]</title>
+  <title>Política de Privacidade – GestaSaúde</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -13,7 +13,8 @@
       --accent: #0f172a;
       --border: #e2e8f0;
       --highlight: #eff6ff;
-      --highlight-border: #bfdbfe;
+      --warning-bg: #fefce8;
+      --warning-border: #eab308;
     }
 
     * {
@@ -85,6 +86,14 @@
       margin: 18px 0;
     }
 
+    .medical-disclaimer {
+      background-color: var(--warning-bg);
+      border-left: 4px solid var(--warning-border);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+
     .contact-box {
       background-color: #f1f5f9;
       border-radius: 8px;
@@ -130,26 +139,32 @@
 <body>
   <main class="container">
     <header>
-      <h1>Política de Privacidade – [NOME DO APLICATIVO]</h1>
+      <h1>Política de Privacidade – GestaSaúde</h1>
       <p class="updated"><strong>Última atualização:</strong> 27 de novembro de 2026</p>
     </header>
 
     <p>
-      Esta Política de Privacidade descreve como <strong>[NOME DO DESENVOLVEDOR OU EMPRESA]</strong> ("nós", "nosso") coleta, utiliza, armazena e protege as informações dos usuários ("você") ao utilizar o aplicativo móvel <strong>[NOME DO APLICATIVO]</strong> ("Aplicativo").
+      Esta Política de Privacidade descreve como <strong>[SEU NOME COMPLETO OU RAZÃO SOCIAL]</strong> ("nós", "nosso") coleta, utiliza, armazena e protege as informações das usuárias e usuários ("você") ao utilizar o aplicativo móvel <strong>GestaSaúde</strong> ("Aplicativo").
     </p>
     <p>
-      Ao criar uma conta ou utilizar o Aplicativo, você concorda com as práticas descritas neste documento, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD) e com as diretrizes da Apple App Store e Google Play Store.
+      Ao criar uma conta ou utilizar o Aplicativo, você concorda com as práticas descritas neste documento, em total conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD) e com as diretrizes da Apple App Store e Google Play Store.
     </p>
 
+    <div class="medical-disclaimer">
+      <strong>Aviso Legal Médico:</strong> O <strong>GestaSaúde</strong> tem caráter exclusivamente informativo, educacional e de organização pessoal do acompanhamento gestacional. <strong>As informações, gráficos e relatórios gerados pelo Aplicativo não constituem aconselhamento, diagnóstico ou prescrição médica e não substituem consultas ou acompanhamento com profissionais de saúde.</strong>
+    </div>
+
     <h2>1. Dados que Coletamos</h2>
-    <p>Para o funcionamento adequado do Aplicativo, podemos coletar as seguintes categorias de dados:</p>
+    <p>Para o funcionamento adequado do GestaSaúde, podemos coletar as seguintes categorias de dados:</p>
     <ul>
-      <li><strong>Dados fornecidos diretamente por você:</strong> Nome, endereço de e-mail, foto de perfil e outras informações inseridas durante o cadastro ou uso das funcionalidades do app.</li>
-      <li><strong>Dados de uso e dispositivo:</strong> Modelo do aparelho, versão do sistema operacional (iOS ou Android), identificador anônimo do dispositivo, registros de falhas (logs de erro) e estatísticas de navegação para melhoria de desempenho.</li>
+      <li><strong>Dados de cadastro e autenticação:</strong> Nome, endereço de e-mail e identificadores de login (incluindo autenticação via <em>Sign in with Apple</em> ou e-mail/senha).</li>
+      <li><strong>Dados sensíveis de saúde e gestação (Art. 11 da LGPD):</strong> Informações inseridas voluntariamente por você para acompanhamento pré-natal, tais como data provável do parto (DPP), idade gestacional, histórico de medições, sintomas, anotações e relatórios exportáveis. Esses dados são tratados exclusivamente mediante o seu consentimento explícito para viabilizar as funcionalidades do Aplicativo.</li>
+      <li><strong>Dados de assinatura e compras:</strong> Status do plano (gratuito ou premium), histórico de assinaturas e identificadores anônimos de transação processados pela Apple App Store, Google Play e RevenueCat. <strong>Não temos acesso aos dados completos do seu cartão de crédito.</strong></li>
+      <li><strong>Dados técnicos e de uso:</strong> Modelo do dispositivo, versão do sistema operacional (iOS ou Android), logs de erro e diagnósticos técnicos para garantir estabilidade e segurança.</li>
       <li><strong>Permissões do dispositivo (quando autorizadas por você):</strong>
         <ul>
-          <li><strong>Câmera / Galeria de Fotos:</strong> Utilizada exclusivamente para [EXPLICAR O MOTIVO, ex: capturar ou selecionar foto de perfil].</li>
-          <li><strong>Localização:</strong> Utilizada exclusivamente para [EXPLICAR O MOTIVO, ex: exibir recursos próximos].</li>
+          <li><strong>Câmera / Galeria de Fotos:</strong> Utilizada exclusivamente para [EXPLICAR O MOTIVO, ex: anexar exames, ultrassons ou foto de perfil]. <em>(Remova se o app não usar câmera/galeria)</em></li>
+          <li><strong>Notificações:</strong> Utilizadas para enviar lembretes de acompanhamento gestacional configurados por você.</li>
         </ul>
       </li>
     </ul>
@@ -157,58 +172,61 @@
     <h2>2. Como Utilizamos os Dados</h2>
     <p>Os dados coletados são utilizados exclusivamente para:</p>
     <ul>
-      <li>Criar, autenticar e gerenciar sua conta de usuário;</li>
-      <li>Fornecer, manter e melhorar as funcionalidades principais do Aplicativo;</li>
-      <li>Enviar comunicações essenciais sobre sua conta, segurança ou atualizações do serviço;</li>
-      <li>Prevenir fraudes, abusos e falhas técnicas.</li>
+      <li>Criar, autenticar e manter sua conta segura;</li>
+      <li>Calcular a evolução gestacional, armazenar seu histórico e gerar relatórios para você compartilhar com seu médico, caso deseje;</li>
+      <li>Gerenciar o acesso aos recursos de assinatura premium;</li>
+      <li>Prevenir fraudes, corrigir falhas técnicas e aprimorar a experiência de uso.</li>
     </ul>
+
     <div class="callout">
-      <strong>Compromisso de privacidade:</strong> Nós não vendemos, alugamos ou comercializamos seus dados pessoais com terceiros para fins publicitários ou comerciais.
+      <strong>Compromisso com seus dados de saúde:</strong> Nós <strong>não vendemos, alugamos ou compartilhamos</strong> seus dados pessoais ou de saúde com terceiros para fins publicitários, de marketing ou criação de perfis comerciais.
     </div>
 
-    <h2>3. Compartilhamento de Dados com Terceiros</h2>
-    <p>Podemos compartilhar informações estritamente necessárias com provedores de infraestrutura tecnológica que atuam como operadores de dados para manter o Aplicativo em funcionamento, tais como:</p>
+    <h2>3. Compartilhamento com Operadores de Infraestrutura</h2>
+    <p>Compartilhamos informações estritamente necessárias apenas com provedores tecnológicos essenciais para operar o Aplicativo, todos sujeitos a obrigações rigorosas de confidencialidade e segurança:</p>
     <ul>
-      <li><strong>Hospedagem e Banco de Dados:</strong> [Ex: Supabase / Firebase / Railway];</li>
-      <li><strong>Análise de Falhas e Desempenho:</strong> [Ex: Expo / Sentry / Google Analytics for Firebase];</li>
-      <li><strong>Processamento de Pagamentos (se aplicável):</strong> [Ex: Apple In-App Purchase / Google Play Billing / Stripe].</li>
+      <li><strong>Hospedagem de Servidor e Banco de Dados:</strong> [Ex: Railway / Render / Supabase / MongoDB Atlas];</li>
+      <li><strong>Gestão de Assinaturas In-App:</strong> RevenueCat, Apple App Store e Google Play Billing;</li>
+      <li><strong>Infraestrutura e Diagnóstico:</strong> Expo Application Services (EAS).</li>
     </ul>
+    <p>O compartilhamento de relatórios de saúde com médicos ou familiares ocorre <strong>apenas por iniciativa direta sua</strong>, por meio da função de exportação/link do Aplicativo.</p>
 
     <h2>4. Armazenamento, Segurança e Retenção</h2>
     <p>
-      Seus dados são armazenados em servidores seguros com criptografia em trânsito (HTTPS/TLS) e controles restritos de acesso. Mantemos suas informações pessoais apenas pelo tempo necessário para cumprir as finalidades descritas nesta política ou enquanto sua conta estiver ativa.
+      Seus dados são protegidos com criptografia em trânsito (HTTPS/TLS), senhas criptografadas e controles restritos de acesso. Mantemos suas informações enquanto sua conta estiver ativa ou pelo período necessário para fornecer os serviços do GestaSaúde.
     </p>
 
-    <h2>5. Seus Direitos e Exclusão de Conta</h2>
+    <h2>5. Seus Direitos e Exclusão Definitiva de Conta (LGPD, Apple e Google)</h2>
     <p>
-      Em conformidade com a LGPD e as políticas da App Store e Google Play, você tem o direito de acessar, corrigir, exportar ou solicitar a exclusão definitiva dos seus dados pessoais a qualquer momento:
+      Nos termos da LGPD e das políticas da App Store e Google Play, você pode acessar, corrigir, exportar ou excluir definitivamente seus dados pessoais e de saúde a qualquer momento:
     </p>
     <ul>
-      <li><strong>Exclusão direta pelo Aplicativo:</strong> Você pode excluir sua conta e todos os dados associados diretamente no menu <strong>[Configurações &gt; Excluir minha conta]</strong> dentro do Aplicativo. A remoção é permanente e irreversível.</li>
-      <li><strong>Exclusão via e-mail:</strong> Caso prefira ou não tenha mais acesso ao Aplicativo, envie um e-mail para <a href="mailto:[SEU E-MAIL DE SUPORTE]">[SEU E-MAIL DE SUPORTE]</a> com o assunto <em>"Exclusão de Conta"</em>. Sua solicitação será atendida em até 7 dias úteis.</li>
+      <li><strong>Exclusão direta pelo Aplicativo:</strong> Acesse o menu <strong>[Configurações &gt; Excluir minha conta]</strong> dentro do GestaSaúde. A exclusão apaga permanentemente sua conta e todos os seus registros gestacionais do nosso banco de dados, de forma irreversível.</li>
+      <li><strong>Exclusão via e-mail:</strong> Caso não tenha mais acesso ao Aplicativo, envie uma solicitação para <a href="mailto:[SEU E-MAIL DE SUPORTE]">[SEU E-MAIL DE SUPORTE]</a> com o assunto <em>"Exclusão de Conta"</em>. Atenderemos seu pedido em até 7 dias úteis.</li>
     </ul>
+    <p><em>Nota sobre assinaturas:</em> Excluir a conta no Aplicativo apaga seus dados, mas o cancelamento de cobranças recorrentes deve ser feito diretamente nas configurações de assinatura da sua conta Apple ID ou Google Play Store.</p>
 
-    <h2>6. Privacidade de Crianças e Adolescentes</h2>
+    <h2>6. Privacidade de Menores</h2>
     <p>
-      O <strong>[NOME DO APLICATIVO]</strong> não é direcionado a menores de 13 anos (ou idade mínima equivalente conforme a legislação aplicável) e não coleta intencionalmente dados pessoais de crianças sem o consentimento verificável dos pais ou responsáveis legais.
+      O <strong>GestaSaúde</strong> não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados de crianças sem o consentimento verificável de pais ou responsáveis legais.
     </p>
 
     <h2>7. Alterações nesta Política</h2>
     <p>
-      Podemos atualizar esta Política de Privacidade periodicamente. Sempre que houver alterações relevantes, notificaremos você pelo próprio Aplicativo ou atualizaremos a data no topo desta página.
+      Podemos atualizar esta Política de Privacidade periodicamente para refletir melhorias no Aplicativo ou exigências legais. A data de atualização no topo desta página indicará sempre a versão vigente.
     </p>
 
-    <h2>8. Contato</h2>
-    <p>Em caso de dúvidas ou solicitações relacionadas aos seus dados pessoais, entre em contato:</p>
+    <h2>8. Contato do Controlador / Encarregado (LGPD)</h2>
+    <p>Para dúvidas, solicitações sobre seus dados pessoais ou questões de privacidade, entre em contato:</p>
     <div class="contact-box">
       <p><strong>Responsável / Controlador:</strong> [SEU NOME COMPLETO OU RAZÃO SOCIAL]</p>
       <p><strong>E-mail de suporte:</strong> <a href="mailto:[SEU E-MAIL DE SUPORTE]">[SEU E-MAIL DE SUPORTE]</a></p>
-      <p><strong>Site / Página do App:</strong> <a href="[URL DO SITE]">[URL DO SITE]</a></p>
+      <p><strong>Página oficial do Aplicativo:</strong> <a href="[URL DO SITE OU GITHUB PAGES]">[URL DO SITE OU GITHUB PAGES]</a></p>
     </div>
   </main>
 
   <footer>
-    &copy; 2026 [NOME DO DESENVOLVEDOR OU EMPRESA]. Todos os direitos reservados.
+    &copy; 2026 GestaSaúde. Todos os direitos reservados.
   </footer>
 </body>
 </html>
